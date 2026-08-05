@@ -7,7 +7,7 @@ RecomMind AI is a content-based learning resource recommendation system. A user 
 ---
 ## Dashboard Preview
 
-![RecomMind AI](docs/frontend/public/images/recomid-ai.png)
+![RecomMind AI](frontend/public/images/recomid-ai.png)
 ---
 
 ## 📖 Overview
