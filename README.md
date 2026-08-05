@@ -5,6 +5,10 @@
 RecomMind AI is a content-based learning resource recommendation system. A user selects at least three interests from a fixed taxonomy, and the backend uses TF-IDF vectorization and cosine similarity to rank a 45-resource catalog and return the closest matches, each with a human-readable explanation of why it was recommended.
 
 ---
+## Dashboard Preview
+
+![RecomMind AI](docs/frontend/public/images/recomid-ai.png)
+---
 
 ## 📖 Overview
 
